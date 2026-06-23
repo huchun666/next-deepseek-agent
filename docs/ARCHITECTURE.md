@@ -199,7 +199,7 @@ COPY package*.json ./
 RUN npm ci --production
 COPY . .
 RUN npm run build
-EXPOSE 3000
+EXPOSE 4000
 CMD ["npm", "start"]
 ```
 

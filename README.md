@@ -39,7 +39,7 @@ DEEPSEEK_API_KEY=sk-xxxxxxxx
 npm run dev
 ```
 
-访问 http://localhost:3000
+访问 http://localhost:4000
 
 ### 4. 生产构建
 
